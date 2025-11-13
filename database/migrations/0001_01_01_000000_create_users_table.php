@@ -18,6 +18,11 @@ return new class extends Migration
             $table->timestamp('email_verified_at')->nullable();
             $table->string('password');
             $table->rememberToken();
+            // Agregar los nuevos campos
+            $table->string('aPaterno');
+            $table->string('aMaterno');
+            $table->integer('telefono');
+
             $table->timestamps();
         });
 
